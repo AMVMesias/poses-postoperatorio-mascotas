@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+runs/
+models/
+datasets/
+yolov8n-pose.pt
+ultralytics/
